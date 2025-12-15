@@ -1,0 +1,170 @@
+/* Fixed Background Layer */
+.background-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1600&q=80') no-repeat center center;
+  background-size: cover;
+  filter: blur(6px);
+  z-index: -2;
+}
+
+/* Overlay to darken the background */
+.background-layer::after {
+  content: '';
+  position: absolute;
+  top:0;
+  left:0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+/* Content Layer */
+.content-layer {
+  position: relative;
+  z-index: 1;
+  color: #f5f5f5;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 80px 20px 50px;
+}
+.hero-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #ffcc00;
+  margin-bottom: 15px;
+  animation: fadeInUp 1s forwards;
+}
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #ccc;
+  animation: fadeInUp 1s forwards;
+  animation-delay: 0.3s;
+}
+
+/* Story Section */
+.story-section {
+  padding: 50px 0;
+}
+.story-img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  transition: transform 0.3s;
+}
+.story-img:hover {
+  transform: scale(1.03);
+}
+.story-text h2 {
+  color: #ffcc00;
+  margin-bottom: 15px;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #ffcc00;
+}
+
+/* Cards */
+.dark-card {
+  background-color: rgba(30,30,30,0.95);
+  border: none;
+  color: #f5f5f5;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.dark-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(255,255,255,0.2);
+}
+
+/* Team Card Hover */
+.team-card-hover {
+  cursor: pointer;
+}
+
+/* Animations */
+.animated-card {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s forwards;
+}
+.animated-card.delay-1 { animation-delay: 0.2s; }
+.animated-card.delay-2 { animation-delay: 0.4s; }
+.animated-card.delay-3 { animation-delay: 0.6s; }
+.animated-card.delay-4 { animation-delay: 0.8s; }
+.animated-card.delay-5 { animation-delay: 1s; }
+
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Story Section */
+.story-section {
+  padding: 60px 20px; /* More top/bottom padding for spacing */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px; /* space between image and text */
+}
+
+/* Story Image Column */
+.story-img-col {
+  flex: 1 1 45%; /* image takes 45% width on desktop */
+  min-width: 300px; /* ensures image doesn't shrink too small */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Story Image */
+.story-img {
+  width: 100%;
+  max-height: 400px; /* limit height for better look */
+  object-fit: cover; /* keep aspect ratio and crop excess */
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s;
+}
+.story-img:hover {
+  transform: scale(1.05); /* slight zoom on hover */
+}
+
+/* Story Text Column */
+.story-text {
+  flex: 1 1 50%; /* text takes ~50% width */
+  min-width: 280px;
+}
+.story-text h2 {
+  color: #ffcc00;
+  margin-bottom: 15px;
+  font-size: 2rem;
+}
+.story-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #f5f5f5;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .story-section {
+    flex-direction: column;
+    padding: 40px 15px;
+  }
+  .story-img {
+    max-height: 300px;
+    margin-bottom: 20px;
+  }
+}
+

@@ -1,0 +1,63 @@
+/* Background same as login */
+.register-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('../assets/pexels-nietjuhart-796609.jpg') no-repeat center/cover;;
+}
+
+/* Compact glassmorphism card */
+.register-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(18px);
+  padding: 25px 30px;
+  border-radius: 14px;
+  width: 260px; /* 🔥 Perfect small size */
+  color: white;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  animation: fadeIn 0.7s ease;
+}
+
+/* Title */
+.register-title {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Buttons */
+.register-btn {
+  width: 100%;
+  padding: 13px;
+  border-radius: 14px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #ff6b6b, #f06595);
+  border: none;
+  color: white;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.register-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(240, 101, 149, 0.45);
+}
+
+
+/* Footer */
+.register-footer {
+  margin-top: 10px;
+  font-size: 0.85rem;
+}
+
+.register-footer a {
+  color: #ffd27e;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

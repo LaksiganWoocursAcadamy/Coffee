@@ -1,0 +1,50 @@
+.menu-card {
+  background: #111;
+  border: 2px solid #b30000;
+  border-radius: 18px;
+  color: #fff;
+  overflow: hidden;
+  transition: 0.4s ease;
+  transform: scale(1);
+}
+
+.menu-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #b30000aa;
+}
+
+.menu-card-img {
+  height: 220px;
+  object-fit: cover;
+  filter: brightness(0.9);
+  transition: 0.3s;
+}
+
+.menu-card:hover .menu-card-img {
+  filter: brightness(1.1);
+}
+
+.menu-card-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #ff4d4d;
+}
+
+.menu-card-price {
+  font-size: 1.2rem;
+  color: #ff9999;
+}
+
+.menu-card-btn {
+  background: #b30000;
+  border: none;
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.menu-card-btn:hover {
+  background: #ff1a1a;
+  transform: translateY(-3px);
+}

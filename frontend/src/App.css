@@ -1,0 +1,18 @@
+/* App.css */
+body {
+  font-family: Arial, sans-serif;
+  padding-top: 70px; /* height of navbar, adjust if needed */
+
+}
+
+main {
+  width: 100%;
+  max-width: 2200px;
+  margin: auto;
+}
+
+/* Footer fix */
+footer {
+  flex-shrink: 0;
+}
+

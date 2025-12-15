@@ -1,0 +1,133 @@
+.menu-section {
+  position: relative;
+  background: black;
+  padding: 60px 0;
+  background-image: url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+.menu-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.75);
+}
+
+/* Section Title */
+.menu-title {
+  font-size: 2.5rem;
+  color: #ffcc00;
+  font-weight: 700;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+/* Slider Container */
+.menu-slider-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* Horizontal scrolling */
+.menu-slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px;
+  scroll-behavior: smooth;
+}
+
+.menu-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* Card Style */
+.menu-card {
+  min-width: 220px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 15px;
+  color: white;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+}
+
+.menu-card-img {
+  width: 100%;
+  height: 160px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* 2-line title */
+.menu-card-title {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  height: 45px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; 
+  -webkit-box-orient: vertical;
+}
+
+.menu-card-price {
+  color: #ffcc00;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+/* Navigation Buttons */
+.nav-btn {
+  background: rgba(255, 204, 0, 0.8);
+  border: none;
+  color: black;
+  font-size: 2rem;
+  padding: 5px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  position: absolute;
+  z-index: 5;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: #ffdd33;
+}
+
+/* Position */
+.left {
+  left: -10px;
+}
+
+.right {
+  right: -10px;
+}
+
+.more-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  background-color: #ffcc00;
+  color: black;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s;
+}
+
+.more-btn:hover {
+  background-color: #ffdd33;
+  transform: translateY(-2px);
+}

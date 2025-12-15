@@ -1,0 +1,115 @@
+/* Full-page background */
+.login-page {
+  background: url('../assets/pexels-nietjuhart-796609.jpg') no-repeat center/cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+  background-size: cover;
+}
+
+/* Dark overlay */
+.login-page::before {
+  content: "";
+  position: absolute;
+  top: 0; 
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+
+/* NEW Modern & Compact Glass Card */
+/* Ultra-compact login card */
+.login-card {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 16px;
+  padding: 18px 20px;
+  width: 450px;
+  max-width: 450px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.35);
+  color: white;
+  animation: fadeIn 0.8s ease;
+  text-align: center;
+}
+
+
+/* Fade animation */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Headline */
+.login-card h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 26px;
+}
+
+/* Beautiful Inputs */
+.form-control {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: #fff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 15px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.form-control::placeholder {
+  color: #eee;
+}
+
+/* Neon glow effect */
+.form-control:focus {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 12px rgba(255, 200, 255, 0.5);
+}
+
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  padding: 13px;
+  border-radius: 14px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #ff6b6b, #f06595);
+  border: none;
+  color: white;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(240, 101, 149, 0.45);
+}
+
+/* Register link */
+.login-card a {
+  color: #ffc2e3;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.login-card a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Fixes */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 28px 20px;
+    max-width: 320px;
+  }
+}
